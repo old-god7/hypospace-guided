@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "checks": [
+    "allowlisted source/data/doc exports",
+    "no absolute drive paths in text (URLs excluded)",
+    "no sk credential pattern",
+    "no env/gguf/exe/dll"
+  ],
+  "issues": []
+}

@@ -1,0 +1,59 @@
+{
+  "parameters": 52001,
+  "gradient_updates": 3480,
+  "best_epoch": 3,
+  "constant_dev": {
+    "brier": 0.23392911154456353,
+    "log_loss": 0.6645297982081809,
+    "mean_prediction": 0.7520215633423181,
+    "actual_success": 0.6578947368421053
+  },
+  "untrained_dev": {
+    "brier": 0.25319854997123914,
+    "log_loss": 0.6995459394626357,
+    "mean_prediction": 0.48941868462583477,
+    "actual_success": 0.6578947368421053
+  },
+  "best_dev": {
+    "brier": 0.07606398742432188,
+    "log_loss": 0.2738217657452201,
+    "mean_prediction": 0.7032155820642386,
+    "actual_success": 0.6578947368421053
+  },
+  "seconds": 162.39730269999563,
+  "checkpoint_sha256": "3d7752cf4aba0a7e118f3a934cf99c361e5520d003b7e3f66b24414fa6709e09",
+  "epoch_checkpoints": {
+    "epoch-000.pt": "2bc2cf274c69f6b54fc3229e4c13a28fee00147c627bbc4d52bb00047b75531f",
+    "epoch-001.pt": "5752813a049aa6ab1e77c5a8badfb745b25fea691a022ef7a82428fa9c827b33",
+    "epoch-002.pt": "b36efa44760bfeeb7cab4083d379685ece410f0c5910bf6ea875c8f6f7436953",
+    "epoch-003.pt": "3d7752cf4aba0a7e118f3a934cf99c361e5520d003b7e3f66b24414fa6709e09",
+    "epoch-004.pt": "4655a45255920a559498d2e5cbe0bdbe97c89073d46463b66b96a6340f22bc77",
+    "epoch-005.pt": "341b273665c5d242e4ab68554884cf7492f7575ba6bfeb0e0c380c70225e9413",
+    "epoch-006.pt": "d239ac2c4c50aaea20a3faed8216baa479583d9dc4796a15a04ca0bc64f8e7d5",
+    "epoch-007.pt": "3151f0076ccbc35e1a796569267e3e54abbf9bfe3c0179c43926c9577a400e73",
+    "epoch-008.pt": "74841a265b83b810ff5bc94e7d3044e6105523c4aaabae6a9e6cdf7f590d0c9f",
+    "epoch-009.pt": "11ea48c3ce400a39057353de8c9d11110bd6827db94983becc6cf57525e9a8a1",
+    "epoch-010.pt": "c4c0d0860fe85cfb69392c885f218141ee45c75e4e880f941cf7629dea0fc114",
+    "epoch-011.pt": "2d679b990af6ae8e54c1a192031781c43f9de02c9675cf6acefb3d2f9147ab23",
+    "epoch-012.pt": "0d0ef41e099dee5ec832db67ad789547ff21bcda81626e684877e780c9f46cae",
+    "epoch-013.pt": "e3e1c34b2a374469d6ef5685b511df43eb3c8a0ed98bd27777723e403ed39d58",
+    "epoch-014.pt": "954d6cb7ca1599432a5efaf7227f8f14d3032f1bed620561915caafd586a4963",
+    "epoch-015.pt": "008f3ddfe817743986412b756c716b56312f39c1f02ef3ee62950aa1c2497f33",
+    "epoch-016.pt": "15c1cc473a9cbeef83d56a002144a35a02ff4d16e6978a8a5b52d2aa9f3a3eb7",
+    "epoch-017.pt": "f93395b048010214eb07300a7c5f9f8676741bf84e2f3cc3368abd7d5c8c7729",
+    "epoch-018.pt": "49755718afe38f7ebb7a0c729c38b5333f76f03d8c29eca56fb3e2f0f43dd9ca",
+    "epoch-019.pt": "4720168300b3ad05b1f7dab26b97aa42e804f4a0776fc7e7fe5e014462e3a3e5",
+    "epoch-020.pt": "e9d8d1fc280bf954d367894a363a5526f97e2866e0656ebc2a3c15a35ffa7db4",
+    "epoch-021.pt": "f6d589728a242d9c32ddf13fd22f62c1efa373f50dcb2eeed04858b8b24373ec",
+    "epoch-022.pt": "5ef49718bf0ef31995aa3e0b2eb083639ad771807eeea68155a38bbe3e683920",
+    "epoch-023.pt": "20aa927c78939215ad1effa6d6e66fb5381d196389e51aa37fb536cd3ac19d48",
+    "epoch-024.pt": "31552723b27d37aaa9f697ff353be1909363c6f2e2102dd689d23acdd9e7aa13",
+    "epoch-025.pt": "628036ca1e8e8df76c9ae9e589848f9f3e6c0aeb9a1adf77149f435ccd2757ed",
+    "epoch-026.pt": "e444a5fcbd77d3798da60d5c9d9b6ad18fc2c7fe56348b3f68396391ce55ba1b",
+    "epoch-027.pt": "f17b7f6264ceae773546894c4793fcf2c4e5e5de72f2e206bfc7cfea429f1210",
+    "epoch-028.pt": "e93df7c9b90247f17bae5842648290ab59b62092cfbf5e5ef77366aa7ab86b4c",
+    "epoch-029.pt": "f9548965ebf94a5617d983ce22e5915857251e2445381c6754028311d4fa3fe1",
+    "epoch-030.pt": "4d608af2f6f7846d01afeec878f582a7ff30a7b602a6a717a20673fa3ac99525"
+  },
+  "limitation": "Prefix prediction calibration is not proof of improved LLM generation; requires paired development rollouts."
+}

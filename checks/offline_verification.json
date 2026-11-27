@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "runs": 6,
+  "candidates": 9558,
+  "checked": [
+    "source hashes",
+    "selected checkpoint hash when locally available",
+    "dev data hashes",
+    "public state replay",
+    "stored online outcomes",
+    "official validity",
+    "reference membership",
+    "per-case V/U/R",
+    "all coverage curves",
+    "run macro means"
+  ],
+  "not_checked": [
+    "omitted model weights in the public repository",
+    "full token probability replay",
+    "HTTP cost re-aggregation from omitted requests",
+    "unseen test generalization",
+    "independent agent audit"
+  ]
+}

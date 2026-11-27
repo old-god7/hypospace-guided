@@ -1,0 +1,4 @@
+torch>=2.6
+networkx>=3.4
+numpy>=1.26
+psutil>=6

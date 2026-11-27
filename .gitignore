@@ -1,0 +1,17 @@
+**/__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+code/runs/
+code/m_evaluation/
+code/development/
+code/runtime.local.json
+code/*.log
+*.gguf
+*.exe
+*.dll
+
+*.pt
+code/vendor/constraint_sampling.py
+code/third_party/

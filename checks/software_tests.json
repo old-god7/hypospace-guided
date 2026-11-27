@@ -1,0 +1,6 @@
+{
+  "status": "passed",
+  "tests": 15,
+  "command": "python -B -m unittest discover -s tests -v",
+  "scope": "packaged source software checks; not benchmark results"
+}

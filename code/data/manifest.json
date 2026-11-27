@@ -1,0 +1,134 @@
+{
+  "schema_version": 2,
+  "settings": {
+    "train": 12,
+    "dev": 4,
+    "test": 8,
+    "seed": 430079,
+    "size": 5,
+    "interventions": [
+      2,
+      3,
+      4
+    ],
+    "min_reference": 16,
+    "max_reference": 1200
+  },
+  "splits": {
+    "train": {
+      "cases": 12,
+      "isomorphism_groups": [
+        "2e939ce0e0592d5d8d0f7c904322f36578ec8d408cdd93d37fef85dea24df3fd",
+        "fc9420b747f6ef3b9ae3c738c81fda62529edf39af1092fa2824f9e1698a694f",
+        "2cdf284ba62d67db84300536d95cde933ee6b0eb216b0902b3d1e761793f4013",
+        "dca7a3bf5afe7b98a1d857ba54ce84c38f753118b90b136c98adc60e52dc901a",
+        "baa8c0b1fc458aefc05bf8e6f18327293c31e4791ea8e8edad6cea61e96cb50f",
+        "16c04e279d3b9c5cae6e59f480c34fc68378a675a7e2c5513dd7ed522b9b10cc",
+        "ca8c0b92aff8882c3e36c260cdbf4a54248716c6aa920e9c79a163fcc8af5820",
+        "2eedec3703e1f33b76bbfb5c29f1d6e61bec7cb041058f91549bbc84c8161778",
+        "ac99eda6d8b5717769a98d922fbade2615d7c6d9e26ae1626bfe3e5b6ec30941",
+        "92eeffbb5cb1e6d1cd8d3f98fceffcab0593ca47bbc5cc60e4579d3232cb6268",
+        "2ab0c08583c30c6e01f65958af5149f2eab75300bd9fdcc7e0b52f6b99568c3a",
+        "ad4a9f6ef00c2c4b008e78012cbb7b9c4f37583d18a0558387f2fdd720090d89"
+      ],
+      "support_isomorphism_groups": [
+        "05776646ecb3375634f6788e628c60f1cc3220fa42fefb7034f9d56e53561f10",
+        "00c40ad385815505a7fe7544da70a168d6e93535c76b285e467154d02645d036",
+        "044e3589911c23fb51f5e095d7d8f144c85f761b5843f7143dacce36c898bd89",
+        "071b81473c3f6aae99d82933ea72264c4569531072e9fc874230d6ab9057bb51",
+        "01510cee1ac81bb124935c42eb0bf94996e54c133045baa2a9729b5f5b5cdab8",
+        "00593643b9789dc4e2323cbd474504a34512f763bde797d3be75a384f5c2bf49",
+        "00412d7ff046457aa8eee37894b896edaedab88e08d4aaacf79f0f0f22657f89",
+        "0e6344537d5519fe3cff50e7efd5ad1eca691903879d6230741abe3921467c27",
+        "009b2e1197747ac15448fb74c6dca5dcbe06cd5fcd38e0c09e06a733c3ba6d8b",
+        "00d858e0258ef0c0cfae16c22c349dd02b4677e8bcd8e49c29be68509b4bef93",
+        "003fcb1109b4ccbf843bbd697c3d26c92101e81942dea181a24a58cd196d3e42",
+        "007a373a8a0cc96bceebbad42ad1fcd82833e5c2ef38ed82b22cab937e9a173d"
+      ],
+      "reference_counts": [
+        16,
+        36,
+        96,
+        128,
+        36,
+        57,
+        24,
+        40,
+        64,
+        32,
+        35,
+        96
+      ],
+      "public_sha256": "1e5f40606bf4138e0db37f286f3bbf3eeb1ac5c4d1d85eb740bb593c8baad582",
+      "evaluator_sha256": "df29ac97dce3a876a3926c4b830690ecc59459fbc2de702b87ea4d2f016a9fef"
+    },
+    "dev": {
+      "cases": 4,
+      "isomorphism_groups": [
+        "c819da32a2a684dc2ae849e79c4e9b9ae36a9e6d8b19c10acf5a11932e87378e",
+        "46c297ef88dc36f41b6e2a8f866251a723b47608b27c950efce0e277564d3360",
+        "062b36fa478666781dbe7b91cddcc01f08f146609c402af2777f25b446046765",
+        "c43a79856267780205ccaa13943f41c5a1074a932d0391a19a18301faef0fe36"
+      ],
+      "support_isomorphism_groups": [
+        "2bd0ca690b177b636abf3d532293281bb04b3a77bbf2eaf623c4843ebb2f8d4e",
+        "0176936e8e192245d837f3b7dff8bea3feadbacbe800bee3e2df80dfc0a8f90f",
+        "0398e17434e1805edf1b537fa7176f7744812c6c0a4405ce8e2169a053274fc2",
+        "004e38d248e6ec1d848622e1811c64ce5da20be1346de4fcdb24bfcf57036565"
+      ],
+      "reference_counts": [
+        1185,
+        72,
+        16,
+        320
+      ],
+      "public_sha256": "8745a9a930fd1760335c9235d6ee9c4e59acf26d86fb574f940d9d331cb99bfe",
+      "evaluator_sha256": "b1a704da96c817fcde0cd0da005f8237dbec4649e730652bba37ce46073bf714"
+    },
+    "test": {
+      "cases": 8,
+      "isomorphism_groups": [
+        "853ba6e5141a7d0d4c6a5bea0e934206dd863e4faeefa437f953caf514380bd9",
+        "e2d7871e7a7010b527acd3f60929a7f7679a92fe37f4ac7326ea240983035fd1",
+        "09618b2da74bf7d888b67172383f4321939afc0043e9cdc81c055e60814615ac",
+        "becffc547aed0c5fcb9ee185f1cdda4fa116b755750e93cbcc24fd1465ea0c00",
+        "3e7e24f6ba14f56c62cb69f5741286e947fb75d6176343a40cde73debca4d2c6",
+        "c7899b4072a83615bd6f0113847e8c86a978d8a94a357a77a082e2280bf8ea0d",
+        "2333541742e7bbecd099f69845349fd4a76717a474159b875523e309b1f7cfbd",
+        "337d805d9db3c74ee2dd8e299ec4f67959ecc4646b04820be59b4acd89e69fd6"
+      ],
+      "support_isomorphism_groups": [
+        "02dd1d9c227b83428a0e5581868a99e937978096ee99691385d455f220e1ad6b",
+        "13d0bcdcecc1db73c7679e4d436c779268eb3d83a2947159cb8e1ad93f94488b",
+        "4939a292c2f5164ddcf27a07ddc7ef96928baa3e8967453a7294a9ecebf0a5c3",
+        "140bf0b4df93065537d580b8bcfe5995d063593cfa5b4f5699e21206cb61a71b",
+        "00cee9f68c22aa4309857e433c09b8192f4d0d20a94b21a2dcd6a674c8777eee",
+        "01f82c8353d21057fe7dc36f3cfce1384408d083fdeebbcf7d21e662eea8163b",
+        "027fd7f51c3804fa3bcd028355ae21f652adbfad1215ef4b6ca373238885fdee",
+        "009530e36d126d39f9086f249898f601780201e9f921a168ed79b041db9eb4e2"
+      ],
+      "reference_counts": [
+        32,
+        80,
+        16,
+        16,
+        33,
+        48,
+        36,
+        48
+      ],
+      "public_sha256": "b1f08fe8c9288b88c55129029f81c7414c34208482236e89c6cb707ef714b2aa",
+      "evaluator_sha256": "4dd09402bd81679cadcfdc6df3b62de80b495936d56d493d0844e3aab13849b1"
+    }
+  },
+  "universe_dags": 29281,
+  "eligible_isomorphism_classes": 87,
+  "excluded_prior_classes": 11,
+  "prior_sources": {
+    "dev.json": "25bd4ca3ea1cf80bd2e5815c9f39ae460a6dbe109ebc03bb1397de1b0388b0c7",
+    "test.json": "bc1742c9ed047b0c53b77c3641b3ef3291ad50e1c3693264cca9266c43962d9f"
+  },
+  "excluded_prior_support_isomorphism_classes": 11,
+  "scope": "Five nodes, 2/3/4 interventions; observation AND solution-support node-renaming isomorphism-disjoint between splits and prior local cases. Not the previous two-intervention test distribution.",
+  "preparation_seconds": 3.7262609000026714
+}

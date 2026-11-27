@@ -1,0 +1,11 @@
+{
+  "url": "https://github.com/Chandler-h-blake/eec4300-hypospace",
+  "commit": "c8530adfbf7d3cdb682f2a2cd3de61c2ddd18f0e",
+  "files_sha256": {
+    "constraint_sampling.py": "de40f87d33ad5d37bfb781f1d3dc9ccf61f26a43256e38546aa252f8108af5e9",
+    "experiment.py": "740e69804cf4e39958f6a59eb1d996a71e6cb1092d5b7071ed6e8a5c5c1a17b2",
+    "benchmark.py": "89e4374ac6d3d0a89bb17799c979b62c7fa9e57ad95fda15b88716ed72914825",
+    "summarize.py": "410b8dca0655feb8321846a449a2580be95b1b03d44e288137e264d91efcb944",
+    "test_constraint_sampling.py": "707976f254cad53beef9285bbe1c8a50754b46b7ea7230c2cdc543c7028ceff8"
+  }
+}

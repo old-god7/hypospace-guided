@@ -1,0 +1,299 @@
+{
+  "aggregates": {
+    "same_client": {
+      "validity": {
+        "mean": 0.6909722222222222,
+        "sample_std_between_two_seeds": 0.011048543456039806,
+        "values": [
+          0.6831597222222222,
+          0.6987847222222222
+        ]
+      },
+      "uniqueness": {
+        "mean": 0.87109375,
+        "sample_std_between_two_seeds": 0.005524271728019903,
+        "values": [
+          0.875,
+          0.8671875
+        ]
+      },
+      "recovery": {
+        "mean": 0.3339069092827004,
+        "sample_std_between_two_seeds": 0.001911351399568032,
+        "values": [
+          0.33255537974683547,
+          0.3352584388185654
+        ]
+      },
+      "distinct_valid": {
+        "mean": 19.0,
+        "sample_std_between_two_seeds": 0.3535533905932738,
+        "values": [
+          18.75,
+          19.25
+        ]
+      },
+      "mean_request_seconds": 46.457603649949306,
+      "mean_generation_seconds": 86.56348744999923,
+      "completion_http_requests_per_seed": [
+        2508,
+        2508
+      ]
+    },
+    "team_native": {
+      "validity": {
+        "mean": 0.7105034722222222,
+        "sample_std_between_two_seeds": 0.027621358640099514,
+        "values": [
+          0.6909722222222222,
+          0.7300347222222222
+        ]
+      },
+      "uniqueness": {
+        "mean": 0.8828125,
+        "sample_std_between_two_seeds": 0.0,
+        "values": [
+          0.8828125,
+          0.8828125
+        ]
+      },
+      "recovery": {
+        "mean": 0.34939510812236285,
+        "sample_std_between_two_seeds": 0.008067301455981803,
+        "values": [
+          0.343690664556962,
+          0.3550995516877637
+        ]
+      },
+      "distinct_valid": {
+        "mean": 19.625,
+        "sample_std_between_two_seeds": 0.8838834764831844,
+        "values": [
+          19,
+          20.25
+        ]
+      },
+      "mean_request_seconds": 27.566379600008077,
+      "mean_generation_seconds": 29.796712299998035,
+      "completion_http_requests_per_seed": [
+        114,
+        114
+      ]
+    },
+    "learned": {
+      "validity": {
+        "mean": 0.7144097222222222,
+        "sample_std_between_two_seeds": 0.05524271728019903,
+        "values": [
+          0.7534722222222222,
+          0.6753472222222222
+        ]
+      },
+      "uniqueness": {
+        "mean": 0.8671875,
+        "sample_std_between_two_seeds": 0.04419417382415922,
+        "values": [
+          0.8984375,
+          0.8359375
+        ]
+      },
+      "recovery": {
+        "mean": 0.3470947609001407,
+        "sample_std_between_two_seeds": 0.00840994615809949,
+        "values": [
+          0.35304149085794656,
+          0.34114803094233476
+        ]
+      },
+      "distinct_valid": {
+        "mean": 19.75,
+        "sample_std_between_two_seeds": 1.7677669529663689,
+        "values": [
+          21,
+          18.5
+        ]
+      },
+      "mean_request_seconds": 52.55920629989487,
+      "mean_generation_seconds": 99.04710144999626,
+      "completion_http_requests_per_seed": [
+        2508,
+        2508
+      ]
+    },
+    "uniform": {
+      "validity": {
+        "mean": 0.6480034722222222,
+        "sample_std_between_two_seeds": 0.027621358640099514,
+        "values": [
+          0.6284722222222222,
+          0.6675347222222222
+        ]
+      },
+      "uniqueness": {
+        "mean": 0.765625,
+        "sample_std_between_two_seeds": 0.011048543456039806,
+        "values": [
+          0.7578125,
+          0.7734375
+        ]
+      },
+      "recovery": {
+        "mean": 0.34253032700421937,
+        "sample_std_between_two_seeds": 0.010776603216263827,
+        "values": [
+          0.3349101177918425,
+          0.3501505362165963
+        ]
+      },
+      "distinct_valid": {
+        "mean": 17.625,
+        "sample_std_between_two_seeds": 0.8838834764831844,
+        "values": [
+          17,
+          18.25
+        ]
+      },
+      "mean_request_seconds": 0,
+      "mean_generation_seconds": 2.585077599997021,
+      "completion_http_requests_per_seed": [
+        0,
+        0
+      ]
+    },
+    "uniform_learned": {
+      "validity": {
+        "mean": 0.6362847222222222,
+        "sample_std_between_two_seeds": 0.011048543456039806,
+        "values": [
+          0.6284722222222222,
+          0.6440972222222222
+        ]
+      },
+      "uniqueness": {
+        "mean": 0.76953125,
+        "sample_std_between_two_seeds": 0.005524271728019903,
+        "values": [
+          0.7734375,
+          0.765625
+        ]
+      },
+      "recovery": {
+        "mean": 0.3373219936708861,
+        "sample_std_between_two_seeds": 0.008023014045504036,
+        "values": [
+          0.33164886603375526,
+          0.3429951213080169
+        ]
+      },
+      "distinct_valid": {
+        "mean": 17.25,
+        "sample_std_between_two_seeds": 0.3535533905932738,
+        "values": [
+          17,
+          17.5
+        ]
+      },
+      "mean_request_seconds": 0,
+      "mean_generation_seconds": 8.073224200001277,
+      "completion_http_requests_per_seed": [
+        0,
+        0
+      ]
+    }
+  },
+  "comparisons": {
+    "same_client": {
+      "recovery": {
+        "absolute_difference": 0.013187851617440294,
+        "relative_difference": 0.03949559368439082
+      },
+      "distinct_valid": {
+        "absolute_difference": 0.75,
+        "relative_difference": 0.03947368421052633
+      },
+      "request_seconds_ratio": 1.1313370077354865,
+      "generation_seconds_ratio": 1.1442133902843021
+    },
+    "team_native": {
+      "recovery": {
+        "absolute_difference": -0.0023003472222221655,
+        "relative_difference": -0.006583799168179971
+      },
+      "distinct_valid": {
+        "absolute_difference": 0.125,
+        "relative_difference": 0.006369426751592355
+      },
+      "request_seconds_ratio": 1.9066416070059293,
+      "generation_seconds_ratio": 3.3240949690279353
+    },
+    "uniform": {
+      "recovery": {
+        "absolute_difference": 0.004564433895921316,
+        "relative_difference": 0.01332563436307077
+      },
+      "distinct_valid": {
+        "absolute_difference": 2.125,
+        "relative_difference": 0.12056737588652489
+      },
+      "request_seconds_ratio": null,
+      "generation_seconds_ratio": 38.31494321490016
+    }
+  },
+  "paired_by_task_averaging_seeds": {
+    "same_client": [
+      {
+        "id": "causal5_58c45d375910",
+        "reference_count": 320,
+        "recovery_difference": 0.006249999999999992,
+        "new_graph_difference": 2
+      },
+      {
+        "id": "causal5_82574c8ab46a",
+        "reference_count": 72,
+        "recovery_difference": 0.048611111111111105,
+        "new_graph_difference": 3.5
+      },
+      {
+        "id": "causal5_83632ab3ba98",
+        "reference_count": 1185,
+        "recovery_difference": -0.002109704641350213,
+        "new_graph_difference": -2.5
+      },
+      {
+        "id": "causal5_fa9ab00bbc23",
+        "reference_count": 16,
+        "recovery_difference": 0.0,
+        "new_graph_difference": 0
+      }
+    ],
+    "team_native": [
+      {
+        "id": "causal5_58c45d375910",
+        "reference_count": 320,
+        "recovery_difference": 0.004687499999999997,
+        "new_graph_difference": 1.5
+      },
+      {
+        "id": "causal5_82574c8ab46a",
+        "reference_count": 72,
+        "recovery_difference": -0.013888888888888895,
+        "new_graph_difference": -1.0
+      },
+      {
+        "id": "causal5_83632ab3ba98",
+        "reference_count": 1185,
+        "recovery_difference": 0.0,
+        "new_graph_difference": 0.0
+      },
+      {
+        "id": "causal5_fa9ab00bbc23",
+        "reference_count": 16,
+        "recovery_difference": 0.0,
+        "new_graph_difference": 0
+      }
+    ]
+  },
+  "independent_development_tasks": 4,
+  "generation_seeds": 2,
+  "warning": "Same four tasks used for 10-way selection; seed repeat is not an independent task test. Seed standard deviations are descriptive only."
+}
