@@ -1,5 +1,5 @@
 {
-  "purpose": "Private team handoff, not a publication",
+  "purpose": "Course project submission: two methods and reproducible development evaluation",
   "exported_candidates": 9558,
   "path_redaction_notice": "Redacted copies are not byte-identical historical evidence; original hashes retained.",
   "copies": [
@@ -175,8 +175,10 @@
       "source": "requirements.txt",
       "packaged": "code/requirements.txt",
       "source_sha256": "c21553c8ab7b1540760a5f76c3d74751eaadd2bbed7156f2d3d2a9d4e65ee6c6",
-      "packaged_sha256": "c21553c8ab7b1540760a5f76c3d74751eaadd2bbed7156f2d3d2a9d4e65ee6c6",
-      "path_redaction": false
+      "packaged_sha256": "6d91364caaa270b5c6e06188aecab6ec60bb6b5df4c9ff7f68bc2039a9092d34",
+      "path_redaction": false,
+      "original_export_sha256": "c21553c8ab7b1540760a5f76c3d74751eaadd2bbed7156f2d3d2a9d4e65ee6c6",
+      "submission_revision": true
     },
     {
       "source": "data/manifest.json",
@@ -214,13 +216,6 @@
       "path_redaction": false
     },
     {
-      "source": "checkpoints/gru-dev32-v2/epoch-005.pt",
-      "packaged": "code/checkpoints/gru-dev32-v2/epoch-005.pt",
-      "source_sha256": "341b273665c5d242e4ab68554884cf7492f7575ba6bfeb0e0c380c70225e9413",
-      "packaged_sha256": "341b273665c5d242e4ab68554884cf7492f7575ba6bfeb0e0c380c70225e9413",
-      "path_redaction": false
-    },
-    {
       "source": "checkpoints/gru-dev32-v2/history.json",
       "packaged": "training/history.json",
       "source_sha256": "d1882c57dcc3e607d1f6b748232f91893bf602bd86fb961b51e77d653409dbe9",
@@ -242,20 +237,6 @@
       "path_redaction": true
     },
     {
-      "source": "M_BUDGET_PROTOCOL.md",
-      "packaged": "reports/M_BUDGET_PROTOCOL.md",
-      "source_sha256": "c4b156d6d016233f8933db7de832265342eed2d3615b229d0a3ac87c46c7c99a",
-      "packaged_sha256": "eda29b94f0a84c625160649e35d9093fa43da78cfdded7cff1b850cb570b1586",
-      "path_redaction": true
-    },
-    {
-      "source": "M_BUDGET_RESULTS.md",
-      "packaged": "reports/M_BUDGET_RESULTS.md",
-      "source_sha256": "4da89f8335a32ffb17860facf6ad67df98d23c30872201189952e90405b83582",
-      "packaged_sha256": "4da89f8335a32ffb17860facf6ad67df98d23c30872201189952e90405b83582",
-      "path_redaction": true
-    },
-    {
       "source": "BUDGET_SOURCE_CHECK.md",
       "packaged": "reports/BUDGET_SOURCE_CHECK.md",
       "source_sha256": "a021fc8f14f57c827e0b615a239ff8d9a2ffeaf4ec5c555825f26202ce6a7917",
@@ -263,25 +244,13 @@
       "path_redaction": true
     },
     {
-      "source": "DEVELOPMENT_ANALYSIS.md",
-      "packaged": "reports/DEVELOPMENT_ANALYSIS.md",
-      "source_sha256": "24dfa99e0ed6b89ffa8da906bc5b1e5b1c112dfcd66665da5b2cd446c976fd08",
-      "packaged_sha256": "24dfa99e0ed6b89ffa8da906bc5b1e5b1c112dfcd66665da5b2cd446c976fd08",
-      "path_redaction": true
-    },
-    {
       "source": "DEVELOPMENT_RESULTS.md",
       "packaged": "reports/DEVELOPMENT_RESULTS.md",
       "source_sha256": "4ee8f5e9bedf02f587c3749b080a99d77a72eed2cbd346eb5fb86d09437e9d3e",
-      "packaged_sha256": "4ee8f5e9bedf02f587c3749b080a99d77a72eed2cbd346eb5fb86d09437e9d3e",
-      "path_redaction": true
-    },
-    {
-      "source": "DEVELOPMENT_PROTOCOL.md",
-      "packaged": "reports/DEVELOPMENT_PROTOCOL.md",
-      "source_sha256": "722e39bc18a24cae14e2f197e80f69119049236e79a440c134fd804cf9995da8",
-      "packaged_sha256": "2c4bf94098f2ad16728cf14784d4dceb14c5da0ba727bb2e8ca485ff6070fbb4",
-      "path_redaction": true
+      "packaged_sha256": "9a21738225a7df360d8558b8fc27d13c94589f91f28f4d2120c95f96168dfb2a",
+      "path_redaction": true,
+      "original_export_sha256": "4ee8f5e9bedf02f587c3749b080a99d77a72eed2cbd346eb5fb86d09437e9d3e",
+      "submission_revision": true
     },
     {
       "source": "development/analysis.json",
@@ -361,38 +330,10 @@
       "path_redaction": true
     },
     {
-      "source": "runs/m-dev-v2-learned-s0/summary.json",
-      "packaged": "evidence/learned-s0/summary.json",
-      "source_sha256": "9d6bd34a262849559e1957b86bbdb8eb236cf722b49b9933195e8821288767ca",
-      "packaged_sha256": "9d6bd34a262849559e1957b86bbdb8eb236cf722b49b9933195e8821288767ca",
-      "path_redaction": true
-    },
-    {
-      "source": "runs/m-dev-v2-learned-s0/state.json",
-      "packaged": "evidence/learned-s0/state.json",
-      "source_sha256": "ea4674504cd3da25d076d3027158bd6d60a0879f8530da6326ae399e7b49fb46",
-      "packaged_sha256": "ea4674504cd3da25d076d3027158bd6d60a0879f8530da6326ae399e7b49fb46",
-      "path_redaction": true
-    },
-    {
       "source": "runs/m-dev-v2-learned-s1/config.json",
       "packaged": "evidence/learned-s1/config.json",
       "source_sha256": "ed6c828bdd088133272e0fbd43ae9150014ae018c23dfa20282cd673ae52b235",
       "packaged_sha256": "ed6c828bdd088133272e0fbd43ae9150014ae018c23dfa20282cd673ae52b235",
-      "path_redaction": true
-    },
-    {
-      "source": "runs/m-dev-v2-learned-s1/summary.json",
-      "packaged": "evidence/learned-s1/summary.json",
-      "source_sha256": "be6027b59c5158927a7166346d820898dcfa78f0e026da95a5109500c18eb2d3",
-      "packaged_sha256": "be6027b59c5158927a7166346d820898dcfa78f0e026da95a5109500c18eb2d3",
-      "path_redaction": true
-    },
-    {
-      "source": "runs/m-dev-v2-learned-s1/state.json",
-      "packaged": "evidence/learned-s1/state.json",
-      "source_sha256": "f65f929fc38d8c1c12bab75247ebe8acdc4b8243d8af0d757edddde6a92d53fd",
-      "packaged_sha256": "f65f929fc38d8c1c12bab75247ebe8acdc4b8243d8af0d757edddde6a92d53fd",
       "path_redaction": true
     },
     {
@@ -403,38 +344,10 @@
       "path_redaction": true
     },
     {
-      "source": "runs/m-dev-v2-team_native-s0/summary.json",
-      "packaged": "evidence/team_native-s0/summary.json",
-      "source_sha256": "9f39e687ae2d82956f732fcdb34076d241d298de7a2ee23085a4c6a707d76ebe",
-      "packaged_sha256": "9f39e687ae2d82956f732fcdb34076d241d298de7a2ee23085a4c6a707d76ebe",
-      "path_redaction": true
-    },
-    {
-      "source": "runs/m-dev-v2-team_native-s0/state.json",
-      "packaged": "evidence/team_native-s0/state.json",
-      "source_sha256": "a0c1fe61e88ea99b62662f9afc9052f4ef57e71c653ac9d1e798b5b13cd8210d",
-      "packaged_sha256": "a0c1fe61e88ea99b62662f9afc9052f4ef57e71c653ac9d1e798b5b13cd8210d",
-      "path_redaction": true
-    },
-    {
       "source": "runs/m-dev-v2-team_native-s1/config.json",
       "packaged": "evidence/team_native-s1/config.json",
       "source_sha256": "58207a066966019b834240b296a90c7c90221bc2bf920e09e173761e18490f6a",
       "packaged_sha256": "58207a066966019b834240b296a90c7c90221bc2bf920e09e173761e18490f6a",
-      "path_redaction": true
-    },
-    {
-      "source": "runs/m-dev-v2-team_native-s1/summary.json",
-      "packaged": "evidence/team_native-s1/summary.json",
-      "source_sha256": "31402f4c7c4078b4994257b9d2df12eb7140ceb145fa1ef3424364448600f178",
-      "packaged_sha256": "31402f4c7c4078b4994257b9d2df12eb7140ceb145fa1ef3424364448600f178",
-      "path_redaction": true
-    },
-    {
-      "source": "runs/m-dev-v2-team_native-s1/state.json",
-      "packaged": "evidence/team_native-s1/state.json",
-      "source_sha256": "3acec7a9fa42ca458322a27bb8328c9f8e05f6e63f42022f06403db3306e0935",
-      "packaged_sha256": "3acec7a9fa42ca458322a27bb8328c9f8e05f6e63f42022f06403db3306e0935",
       "path_redaction": true
     },
     {
@@ -445,39 +358,12 @@
       "path_redaction": true
     },
     {
-      "source": "runs/m-dev-v2-same_client-s0/summary.json",
-      "packaged": "evidence/same_client-s0/summary.json",
-      "source_sha256": "a1c9ab2696daa548cd9aea8f0bb147b33daef20f9364c3d3c09417d3311995eb",
-      "packaged_sha256": "a1c9ab2696daa548cd9aea8f0bb147b33daef20f9364c3d3c09417d3311995eb",
-      "path_redaction": true
-    },
-    {
-      "source": "runs/m-dev-v2-same_client-s0/state.json",
-      "packaged": "evidence/same_client-s0/state.json",
-      "source_sha256": "f4f9c0e20cfd5416477b32d880621ee24945316b19c95860e5357225d8dee23f",
-      "packaged_sha256": "f4f9c0e20cfd5416477b32d880621ee24945316b19c95860e5357225d8dee23f",
-      "path_redaction": true
-    },
-    {
       "source": "runs/m-dev-v2-same_client-s1/config.json",
       "packaged": "evidence/same_client-s1/config.json",
       "source_sha256": "ef17e555ac0c37ca1cbbb458f0c7d88376337e6e84d0edd7b3d0823d5d7557ea",
       "packaged_sha256": "ef17e555ac0c37ca1cbbb458f0c7d88376337e6e84d0edd7b3d0823d5d7557ea",
       "path_redaction": true
-    },
-    {
-      "source": "runs/m-dev-v2-same_client-s1/summary.json",
-      "packaged": "evidence/same_client-s1/summary.json",
-      "source_sha256": "90da794e0b8062bff9d98c0ff9cef3b229e46192b52fdc952bea2e07b3e635cf",
-      "packaged_sha256": "90da794e0b8062bff9d98c0ff9cef3b229e46192b52fdc952bea2e07b3e635cf",
-      "path_redaction": true
-    },
-    {
-      "source": "runs/m-dev-v2-same_client-s1/state.json",
-      "packaged": "evidence/same_client-s1/state.json",
-      "source_sha256": "e62c3ad814e5cd88cd8fe5738991c122721d8e498871db87db82134b5f5d82f0",
-      "packaged_sha256": "e62c3ad814e5cd88cd8fe5738991c122721d8e498871db87db82134b5f5d82f0",
-      "path_redaction": true
     }
-  ]
+  ],
+  "documentation_revision": "Submission-oriented organization; measurements and experimental source unchanged"
 }
