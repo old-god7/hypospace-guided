@@ -7,8 +7,10 @@
       "source": "bootstrap.py",
       "packaged": "code/bootstrap.py",
       "source_sha256": "64263df799233a62c44e362dedf391ced1fbea89daa2e9dbe55ae5acdb227749",
-      "packaged_sha256": "64263df799233a62c44e362dedf391ced1fbea89daa2e9dbe55ae5acdb227749",
-      "path_redaction": false
+      "packaged_sha256": "f4fa73adc8ae4bf08dfb2a12af48c1593f08e04d4d0d51013f7d2c413f9f781b",
+      "path_redaction": false,
+      "original_export_sha256": "64263df799233a62c44e362dedf391ced1fbea89daa2e9dbe55ae5acdb227749",
+      "submission_revision": true
     },
     {
       "source": "development.py",
@@ -365,5 +367,8 @@
       "path_redaction": true
     }
   ],
-  "documentation_revision": "Submission-oriented organization; measurements and experimental source unchanged"
+  "documentation_revision": "Submission-oriented organization; measurements and experimental source unchanged",
+  "historical_source_snapshots": {
+    "bootstrap.py": "evidence/source/bootstrap.py"
+  }
 }

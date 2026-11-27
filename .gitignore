@@ -15,3 +15,13 @@ code/*.log
 *.pt
 code/vendor/constraint_sampling.py
 code/third_party/
+
+# Local credentials and runtime assets
+*.pem
+*.key
+*.p12
+*.pfx
+*.safetensors
+*.ckpt
+.venv/
+venv/

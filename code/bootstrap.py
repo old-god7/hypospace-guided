@@ -36,7 +36,13 @@ def main():
             content=local.read_bytes()
         import hashlib
         if hashlib.sha256(content).hexdigest()!=expected:
-            raise ValueError('Source SHA mismatch: '+url)
+            # Historical Windows snapshots used CRLF. Accept a line-ending
+            # conversion ONLY when it reproduces the exact pinned SHA256.
+            candidates = [content.replace(b'\r\n', b'\n'),
+                          content.replace(b'\r\n', b'\n').replace(b'\n', b'\r\n')]
+            content = next((data for data in candidates if hashlib.sha256(data).hexdigest()==expected), None)
+            if content is None:
+                raise ValueError('Source SHA mismatch: '+url)
         target.write_bytes(content)
     if not (ROOT/'vendor/source.json').exists():
         write(ROOT/'vendor/source.json',{'url':'https://github.com/Chandler-h-blake/eec4300-hypospace',

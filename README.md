@@ -59,7 +59,7 @@ q(t | s, p) ∝ P_Qwen(t | s, p) × [ε + vθ(s, p+t)]^λ
 | 总候选数 | 3种配置 × 2种子 × 1593次 = **9,558次** |
 | 推理环境 | 本地 RTX 4060 Laptop 8GB、llama.cpp b12674，无付费API |
 
-训练与开发数据按观察及答案支持集的节点重命名同构分组隔离。第5轮权重在 M 次评测前已经选定，本轮未重新训练或调参。
+训练与开发数据按观察及答案支持集的节点重命名同构分组隔离。第5轮权重在 M 次评测前已经选定，本轮未重新训练或调参。权重身份以 `reports/m_evaluation/protocol.json` 的 `checkpoint_sha256` 为准；`training/report.json` 的 `best_epoch=3` 对应预测损失最优权重，和生成评测选用的第5轮是两个不同记录。
 
 ## 5. 结果
 
@@ -92,7 +92,7 @@ q(t | s, p) ∝ P_Qwen(t | s, p) × [ε + vθ(s, p+t)]^λ
 核对结果无需下载 LLM 或执行模型推理：
 
 ```bash
-git clone https://github.com/old-god7/hypospace-guided.git
+git clone -c core.autocrlf=false https://github.com/old-god7/hypospace-guided.git
 cd hypospace-guided
 python -B check_package.py
 python -m pip install networkx numpy scipy pyyaml
@@ -102,7 +102,7 @@ cd ..
 python -B verify_shared_results.py
 ```
 
-`check_package.py` 校验发布文件哈希。`bootstrap.py --download` 获取固定版本的上游小型源码并核验SHA256；不下载模型。`verify_shared_results.py` 从9,558次保存输出重放公开状态，调用官方验证器检查合法性和参考集合成员关系，并核对逐题指标、覆盖曲线和汇总。
+`check_package.py` 校验发布文件哈希；仓库保留字节级换行，克隆命令显式关闭换行转换。`bootstrap.py --download` 获取固定版本的上游小型源码并核验SHA256；不下载模型。`verify_shared_results.py` 从9,558次保存输出重放公开状态，调用官方验证器检查合法性和参考集合成员关系，并核对逐题指标、覆盖曲线和汇总。
 
 ## 7. 运行与训练
 
@@ -138,3 +138,5 @@ python -B -m unittest discover -s tests -v
 ## 9. 参考与实现来源
 
 任务与评分来自 [HypoSpace](https://github.com/CTT-Pavilion/_HypoSpace)，在线约束实现来自[团队成员仓库](https://github.com/Chandler-h-blake/eec4300-hypospace)。学习引导借鉴 [FUDGE](https://aclanthology.org/2021.naacl-main.276/) 和 [NADO](https://arxiv.org/abs/2205.14219) 的前缀预测与解码控制思想，适配到动态反馈和新合法答案发现目标。版本、模型来源及授权范围见[来源说明](来源与边界.md)。
+
+本仓库的当前版本核查说明见[仓库检查记录](REPOSITORY_REVIEW.md)。

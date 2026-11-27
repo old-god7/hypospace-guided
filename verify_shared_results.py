@@ -24,7 +24,10 @@ for label,expected in summaries.items():
     config=read(folder/'config.json')
     assert digest(config)==expected['config_sha256']
     for rel,h in config['source_hashes'].items():
-        assert sha(ROOT/'code'/rel)==h,rel
+        current = ROOT/'code'/rel
+        historical = ROOT/'evidence/source'/rel
+        source = current if current.exists() and sha(current)==h else historical
+        assert source.exists() and sha(source)==h,rel
     if config['checkpoint_sha256'] and (ROOT/'code/checkpoints/gru-dev32-v2/epoch-005.pt').exists():
         assert sha(ROOT/'code/checkpoints/gru-dev32-v2/epoch-005.pt')==config['checkpoint_sha256']
     grouped={cid:[] for cid in cases}
